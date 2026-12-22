@@ -1,8 +1,17 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/product-feeds` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.1-alpha - 2026-12-22
+
+### Changed
+
+- Requires `phil/money` 0.2 and `phil/url` 0.2, the minor versions published on 2026-12-15, and no earlier ones.
+- Accepts `phil/url` 0.3, the minor version its main branch opens, as well as 0.2.
 
 ## 0.1.0-alpha - 2026-11-15
 

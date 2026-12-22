@@ -1,5 +1,7 @@
 # phil/product-feeds
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/product-feeds/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/product-feeds)
+
 **Product feeds for comparison sites and marketplaces, written to a file in constant memory and swapped into place
 whole.**
 
@@ -78,7 +80,7 @@ echo $feed->items; // 1
 
 ## Requirements
 
-PHP 8.5 or later with `ext-mbstring`; `phil/money` 0.1 and `phil/url` 0.1.4, which requires the intl and URI
+PHP 8.5 or later with `ext-mbstring`; `phil/money` 0.1 and `phil/url` 0.1.6, which requires the intl and URI
 extensions.
 
 ## Contributing

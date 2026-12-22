@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=a04c63a1866c4056fa86de1ab6fb53bb7aea763e02b9448868f90d65c1295a81 -->
+<!-- phil-dev source-sha256=9bb2dda3d4c6a2380d9bb1816d6daaa5c4bd647005a465c050dd5c7794f2cf00 -->
 # phil/product-feeds
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/product-feeds/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/product-feeds)
 
 **Flux de produits pour les comparateurs et les places de marché, écrit dans un fichier en mémoire constante puis mis
 en place d'un seul coup.**
@@ -81,7 +83,7 @@ echo $feed->items; // 1
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente avec `ext-mbstring` ; `phil/money` 0.1 et `phil/url` 0.1.4, qui exige les
+PHP 8.5 ou une version plus récente avec `ext-mbstring` ; `phil/money` 0.1 et `phil/url` 0.1.6, qui exige les
 extensions intl et URI.
 
 ## Contribuer
